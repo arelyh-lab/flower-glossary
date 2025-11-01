@@ -1,0 +1,75 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, #f5fcff, #d9f7ec);
+  margin: 0;
+  padding: 2em;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2em;
+}
+
+#pltTitle {
+  color: #07a;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #444;
+}
+
+.col {
+  width: 20em;
+  padding: 1em;
+  float: left;
+  margin: 1em;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.flower {
+  margin-bottom: 0.8em;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.flower:hover {
+  transform: translateX(5px);
+}
+
+.botanic {
+  color: darkgreen;
+  font-style: italic;
+  display: none;
+}
+
+.pic {
+  border-bottom: thin dashed darkgreen;
+}
+
+.imgdiv {
+  position: absolute;
+  display: none;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  background: #fff;
+  padding: 8px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.imgdiv img {
+  max-width: 150px;
+  border-radius: 6px;
+}
+
+footer {
+  clear: both;
+  text-align: center;
+  margin-top: 2em;
+  padding-top: 1em;
+  color: #555;
+  font-size: 0.9em;
+}

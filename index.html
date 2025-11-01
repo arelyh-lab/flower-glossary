@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flower Glossary</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- jQuery library -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1 id="pltTitle">Flower Glossary</h1>
+    <h2>Click to Reveal Botanic Names 🌿</h2>
+  </header>
+
+  <main>
+    <div class="col">
+      <div id="a" class="flower"><span class="pic" title="imgA">Aster</span> - <span class="botanic">Asteraceae</span></div>
+      <div id="b" class="flower"><span>Basil</span> - <span class="botanic">Ocimum basilicum</span></div>
+      <div id="c" class="flower"><span class="pic" title="imgC">Carnation</span> - <span class="botanic">Dianthus caryophyllus</span></div>
+      <div id="d" class="flower"><span>Daisy</span> - <span class="botanic">Bellis perennis</span></div>
+      <div id="e" class="flower"><span class="pic" title="imgL">Lily</span> - <span class="botanic">Lilium</span></div>
+    </div>
+
+    <div class="col">
+      <div id="f" class="flower"><span>Fern</span> - <span class="botanic">Polypodiopsida</span></div>
+      <div id="g" class="flower"><span>Gardenia</span> - <span class="botanic">Gardenia jasminoides</span></div>
+      <div id="h" class="flower"><span>Hyacinth</span> - <span class="botanic">Hyacinthus orientalis</span></div>
+      <div id="i" class="flower"><span>Iris</span> - <span class="botanic">Iris germanica</span></div>
+      <div id="j" class="flower"><span>Jasmine</span> - <span class="botanic">Jasminum officinale</span></div>
+    </div>
+
+    <!-- Image divs for hover -->
+    <div id="imgA" class="imgdiv"><img src="images/aster.jpg" alt="Aster"></div>
+    <div id="imgC" class="imgdiv"><img src="images/carnation.jpg" alt="Carnation"></div>
+    <div id="imgL" class="imgdiv"><img src="images/lily.jpg" alt="Lily"></div>
+  </main>
+
+  <footer>
+    <p>Type a letter (A–J) to jump to the first flower starting with that letter 🌼</p>
+  </footer>
+</body>
+</html>
